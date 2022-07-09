@@ -30,13 +30,30 @@ Next the installer will start.
 
 ## Select the OS
 
-You can select the default Raspberry pi OS (32 bits). 
+You can select the default Raspberry Pi OS (32 bits). 
 
-[Default os](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-os.jpg)
+![Default OS](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-os.jpg)
 
 In this tutorial we will use the full version because we are going to need additional software which is already available in this image.
 
-[Full os](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-os-full.jpg)
+Select Raspberry Pi OS (other) followed by Raspberry Pi OS Full (32 bits)
+
+![Full OS](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-os-full.jpg)
+
+## Select your card
+
+Next you will need to select the micro SD card you want to use to boot your Pi. You will need some card reader for your PC to plug-in the micro SD card.
+
+![Select Card](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-select-card.jpg)
+
+## Write and verify the micro SD card
+
+Now you can press write and after a warning about the override of you SD card, the write process will start
+
+![Write Card](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-start-writing.jpg)
+
+
+
 
 
 
