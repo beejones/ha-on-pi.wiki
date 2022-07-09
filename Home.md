@@ -1,1 +1,10 @@
-Welcome to the ha-on-pi wiki!
+Welcome to the ha-on-pi wiki.
+
+This WIKI explains you how to setup a [https://www.raspberrypi.com/](Raspberry pi) with [https://www.home-assistant.io/](Home Assistant).
+
+Home Assistant is a very popular home automation platform allowing a huge amount of customizations.
+
+# Content
+
+## ## (Download Installer)
+
