@@ -53,7 +53,7 @@ Now you can press write and after a warning about the override of you SD card, t
 ![Write Card](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-start-writing.jpg)
 
 
-
+When the write finished you can remove the micro SD card from you card reader.
 
 
 
