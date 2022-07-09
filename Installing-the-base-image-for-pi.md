@@ -25,3 +25,19 @@ It is normally not advisable to download .exe files and start them on your syste
 By double clicking the exe file, the installer will open and follow the wizard. At the end press Finish to run the installer.
 
 ![Finish the installer](https://github.com/beejones/ha-on-pi/blob/main/img/Finish-Installer.jpg)
+
+Next the installer will start.
+
+## Select the OS
+
+You can select the default Raspberry pi OS (32 bits). 
+
+[Default os](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-os.jpg)
+
+In this tutorial we will use the full version because we are going to need additional software which is already available in this image.
+
+[Full os](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-os-full.jpg)
+
+
+
+
