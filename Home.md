@@ -8,3 +8,4 @@ Home Assistant is a very popular home automation platform allowing a huge amount
 
 [Install](https://github.com/beejones/ha-on-pi/wiki/Installing-the-base-image-for-pi)
 
+[Initial setup Rasbian](https://github.com/beejones/ha-on-pi/wiki/Initial-setup-of-Rasbian)
