@@ -6,5 +6,5 @@ Home Assistant is a very popular home automation platform allowing a huge amount
 
 # Content
 
-## ## (Download Installer)
+## (Installing the base image for pi)
 
