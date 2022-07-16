@@ -34,11 +34,6 @@ You can select the default Raspberry Pi OS (32 bits).
 
 ![Default OS](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-os.jpg)
 
-In this tutorial we will use the full version because we are going to need additional software which is already available in this image.
-
-Select Raspberry Pi OS (other) followed by Raspberry Pi OS Full (32 bits)
-
-![Full OS](https://github.com/beejones/ha-on-pi/blob/main/img/pi-installer-os-full.jpg)
 
 ## Select your card
 
