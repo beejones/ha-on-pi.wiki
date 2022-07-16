@@ -18,3 +18,6 @@ This command cannot run in ssh and needs to be done directly on Pi.
 sudo apt install apparmor -y
 ```
 
+## Open Home Assistant
+
+Open a browser and head over to the local page: http://<your ip>:8123/
