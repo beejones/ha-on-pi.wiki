@@ -12,7 +12,32 @@ It will ask for basic information such as:
 
 After the update you will be prompted to restart the Pi.
 
-After reboot the Pi will enter into the default raspbian screen.
+After reboot the Pi will enter into the default Raspbian screen.
+
+# Enable SSH
+
+Click the Pi icon (top left). Go to Preferences/Raspberry Pi Configuration.
+
+Select the Interface tab. Here you can enable SSH.
+
+Next you need to find your ip address by opening a terminal vis the top menu. 
+
+Run:
+```shell
+ifconfig
+```
+
+Open a terminal or a Command Prompt (Windows).
+
+```shell
+ssh pi@<your ip>
+The authenticity of host '<your ip> (<your ip>)' can't be established.
+ECDSA key fingerprint is SHA256:q5XT7OvjJI1kaaomKyss2kom60cJ1tIUZdKOZHq5YXQ.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '<your ip>' (ECDSA) to the list of known hosts.
+pi@<your ip>'s password:
+```
+ 
 
 # Remote Desktop
 
