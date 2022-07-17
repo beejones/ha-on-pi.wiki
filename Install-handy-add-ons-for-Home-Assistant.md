@@ -25,7 +25,11 @@ We will install the Mosquitto broker to handle the MQTT protocol.
 
 Get over to Settings/Add-on store and search for Mosquitto to install.
 
+# Node-Red
 
+A fantastic tool to configure your devices and build simple scripts.
+
+[Node-Red](https://nodered.org/) is available in  Settings/Add-on store.
 
 # Zigbee2mqtt
 
