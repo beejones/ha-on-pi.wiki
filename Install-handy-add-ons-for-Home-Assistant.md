@@ -29,7 +29,9 @@ Get over to Settings/Add-on store and search for Mosquitto to install.
 
 A fantastic tool to configure your devices and build simple scripts.
 
-[Node-Red](https://nodered.org/) is available in  Settings/Add-on store.
+[Node-Red](https://nodered.org/) is available in Settings/Add-on store.
+
+Node-Red is handy to define all your devices and map them to MQTT topics. It is also very easy to define groups of devices.
 
 # Zigbee2mqtt
 
