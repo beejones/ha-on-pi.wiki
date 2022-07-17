@@ -11,3 +11,5 @@ Home Assistant is a very popular home automation platform allowing a huge amount
 [Initial setup Raspbian](https://github.com/beejones/ha-on-pi/wiki/Initial-setup-of-Raspbian)
 
 [Install Home Assistant Supervised](https://github.com/beejones/ha-on-pi/wiki/Install-Home-Assistant-Supervised)
+
+[Install handy Home Assistant tools](https://github.com/beejones/ha-on-pi/wiki/Install-handy-add-ons-for-Home-Assistant)
