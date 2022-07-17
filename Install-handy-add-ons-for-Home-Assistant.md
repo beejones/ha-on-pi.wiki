@@ -32,7 +32,7 @@ Get over to Settings/Add-on store and search for Mosquitto to install.
 When using zigbee devices this is a must have.
 [Install zigbee2mqtt](https://github.com/zigbee2mqtt/hassio-zigbee2mqtt)
 
-Check the zigbee port:
+Check the zigbee port in the Home Assistant Terminal:
 
 ```shell
 ls -l /dev/serial/by-id
@@ -46,3 +46,13 @@ serial:
 Make sure to generate a new network id. Add:
 advanced:
   pan_id: GENERATE
+
+Next [install zigbee2mqtt assistant](https://github.com/yllibed/Zigbee2MqttAssistant)
+Go to its configuration and change:
+mqttport: ''
+
+to
+
+mqttport: 1883
+
+ 
