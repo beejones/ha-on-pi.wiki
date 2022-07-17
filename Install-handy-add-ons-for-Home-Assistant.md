@@ -49,6 +49,7 @@ advanced:
 
 Next [install zigbee2mqtt assistant](https://github.com/yllibed/Zigbee2MqttAssistant)
 Go to its configuration and change:
+
 mqttport: ''
 
 to
