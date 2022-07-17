@@ -1,3 +1,8 @@
+# Just remove add-ons that you don't need
+
+The image is equipped with a set of handy add-ons. If you do not need certain add-ons, you can simply uninstall them. 
+All add-ons are installed in their proper docker container.
+
 # Terminal & SSH
 
 We can connect to our Home Assistant container from the browser by installing Terminal & SSH.
@@ -27,7 +32,17 @@ Get over to Settings/Add-on store and search for Mosquitto to install.
 When using zigbee devices this is a must have.
 [Install zigbee2mqtt](https://github.com/zigbee2mqtt/hassio-zigbee2mqtt)
 
+Check the zigbee port:
+
+```shell
+ls -l /dev/serial/by-id
+```
+
+
 You will need to add one configuration to the add-on to tell the add-on which zigbee device you are using.
 serial:
   port: /dev/ttyUSB0
 
+Make sure to generate a new network id. Add:
+advanced:
+  pan_id: GENERATE
