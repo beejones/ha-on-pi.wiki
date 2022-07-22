@@ -27,7 +27,7 @@ Get over to Settings/Add-on store and search for Mosquitto to install.
 
 Go to Settings/Devices & Services
 
-Open MQTT and configure. Select Mosquitto as default MQTT broker.
+Open MQTT and configure. Press submit to make Mosquitto the default MQTT broker.
 
 # Node-Red
 
