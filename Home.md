@@ -13,3 +13,5 @@ Home Assistant is a very popular home automation platform allowing a huge amount
 [Install Home Assistant Supervised](https://github.com/beejones/ha-on-pi/wiki/Install-Home-Assistant-Supervised)
 
 [Install handy Home Assistant tools](https://github.com/beejones/ha-on-pi/wiki/Install-handy-add-ons-for-Home-Assistant)
+
+[Install HACS](https://github.com/beejones/ha-on-pi/wiki/Install-handy-add-ons-for-Home-Assistant)
