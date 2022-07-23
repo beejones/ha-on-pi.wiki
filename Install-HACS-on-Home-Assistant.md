@@ -15,3 +15,4 @@ Go to Settings/Device & Services
 
 Press "Add integration" and search for HACS.
 
+Install HACS and follow the wizard.
