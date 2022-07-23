@@ -11,4 +11,7 @@ sudo docker restart homeassistant
 
 # Install HACS as an add-on
 
+Go to Settings/Device & Services
+
+Press "Add integration" and search for HACS.
 
