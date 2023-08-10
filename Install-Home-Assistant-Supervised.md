@@ -10,8 +10,8 @@ When installing the Agent for Home Assistant OS, you need to head to this [relea
 
 Run (update to the latest version):
 ```shell
-wget https://github.com/home-assistant/os-agent/releases/download/1.2.2/os-agent_1.2.2_linux_armv7.deb
-sudo dpkg -i ./os-agent_1.2.2_linux_armv7.deb
+wget https://github.com/home-assistant/os-agent/releases/download/1.5.1/os-agent_1.5.1_linux_armv7.deb
+sudo dpkg -i ./os-agent_1.5.1_linux_armv7.deb
 ```
 This command cannot run in ssh and needs to be done directly on Pi.
 ```shell
