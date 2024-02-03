@@ -7,7 +7,7 @@ During the process, your ip might changes because of changes to the network stac
 See [Home Assistant](https://github.com/home-assistant/supervised-installer)
 The latest Supervised version only support Debian 12. We need to install a version for Debian 11 (Raspbian)
 ```
-wget https://github.com/home-assistant/supervised-installer/releases/1.4.3/download/homeassistant-supervised.deb
+wget https://github.com/home-assistant/supervised-installer/releases/latest/download/homeassistant-supervised.deb
 apt install ./homeassistant-supervised.deb
 ```
 
