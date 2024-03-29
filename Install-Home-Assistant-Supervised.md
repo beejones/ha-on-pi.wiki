@@ -5,10 +5,15 @@ During the process, your ip might changes because of changes to the network stac
 
 
 See [Home Assistant](https://github.com/home-assistant/supervised-installer)
-
 Use Raspbian PI OS (64 bits) - Debian Bookworm
 
-Make sure docker ce is installed
+Make sure docker CE is installed
+```
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo sh get-docker.sh
+```
+
+
 ```
 wget https://github.com/home-assistant/supervised-installer/releases/latest/download/homeassistant-supervised.deb
 sudo apt install ./homeassistant-supervised.deb
