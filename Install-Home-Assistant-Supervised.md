@@ -8,19 +8,26 @@ See [Home Assistant](https://github.com/home-assistant/supervised-installer)
 
 Use Raspbian PI OS (64 bits) - Debian Bookworm
 
+Use linux_aarch64.deb as architecture for install files.
+
 Make sure docker CE is installed
 ```
 curl -fsSL https://get.docker.com -o get-docker.sh
 sudo sh get-docker.sh
 ```
-
-
+Install the Agent for Home Assistant OS. See [releases](https://github.com/home-assistant/os-agent/releases/latest) page.
+```
+LATEST_RELEASE=$(curl -s https://api.github.com/repos/home-assistant/os-agent/releases/latest)
+ASSET_URL=$(echo $LATEST_RELEASE | jq -r '.assets[] | select(.name | contains("linux_aarch64.deb")) | .browser_download_url')
+wget $ASSET_URL -O os-agent_latest_linux_aarch64.deb
+sudo dpkg -i os-agent_latest_linux_aarch64.deb
+```
+Install Home Assistant Supervised
 ```
 wget https://github.com/home-assistant/supervised-installer/releases/latest/download/homeassistant-supervised.deb
 sudo apt install ./homeassistant-supervised.deb
 ```
 
-When installing the Agent for Home Assistant OS, you need to head to this [releases](https://github.com/home-assistant/os-agent/releases/latest) page.
 
 Run (update to the latest version):
 ```shell
