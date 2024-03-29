@@ -5,10 +5,11 @@ During the process, your ip might changes because of changes to the network stac
 
 
 See [Home Assistant](https://github.com/home-assistant/supervised-installer)
-The latest Supervised version only support Debian 12. We need to install a version for Debian 11 (Raspbian)
+Use Raspbian PI OS (64 bits) - Debian Bookworm
+Make sure docker ce is installed
 ```
 wget https://github.com/home-assistant/supervised-installer/releases/latest/download/homeassistant-supervised.deb
-apt install ./homeassistant-supervised.deb
+sudo apt install ./homeassistant-supervised.deb
 ```
 
 When installing the Agent for Home Assistant OS, you need to head to this [releases](https://github.com/home-assistant/os-agent/releases/latest) page.
