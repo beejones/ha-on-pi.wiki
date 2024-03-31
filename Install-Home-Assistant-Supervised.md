@@ -45,8 +45,8 @@ Open a browser and head over to the local page: http://<your ip>:8123/
 
 # Uninstall
 ```
-systemctl disable hassio-apparmor.service hassio-supervisor.service 
-systemctl stop hassio-apparmor.service hassio-supervisor.service 
+sudo systemctl disable hassio-apparmor.service hassio-supervisor.service 
+sudo systemctl stop hassio-apparmor.service hassio-supervisor.service 
 
 docker stop $(docker ps -a -q) 
 docker rm $(docker ps -a -q)
